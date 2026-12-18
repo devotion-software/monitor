@@ -1,0 +1,30 @@
+{
+  "name": "@devotion/monitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A status endpoint for Devotion Software apps, read by the devotion.software admin monitor.",
+  "type": "module",
+  "repository": "github:devotion-software/monitor",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "check": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "^5.9.3"
+  }
+}
